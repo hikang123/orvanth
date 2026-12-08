@@ -1,0 +1,5 @@
+# Public documentation is selected explicitly.
+*
+!/.gitignore
+!/README.md
+!/TECHNICAL_OVERVIEW.md
