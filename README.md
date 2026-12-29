@@ -1,5 +1,29 @@
 # ORVANTH
 
+**Would you let an assistant send a private document to a cloud model after approving a local summary?**
+
+```mermaid
+flowchart LR
+  A[Proposed action] --> B{Approval active?}
+  B -->|No| C[Pause]
+  B -->|Yes| D{Same purpose, effect, destination and resource?}
+  D -->|Yes| E[In scope]
+  D -->|No or unknown| F[Ask again]
+```
+
+## Run six consent scenarios
+
+```sh
+python3 scenarios.py
+python3 scenarios.py --json
+```
+
+The [executable examples](scenarios.py) compare synthetic action descriptions with a fixed approval. A local read stays in scope. A cloud upload changes both the effect and destination. Withdrawing consent takes precedence over a matching request.
+
+This teaching model trusts its inputs and compares exact labels. It cannot observe or block real actions. The full architecture remains a research proposal.
+
+[Suggest a counterexample](https://github.com/hikang123/orvanth/issues/new) using a fictional approval, proposed action and expected decision. Please omit private data.
+
 **Architecture & Design**
 
 ORVANTH is a security architecture research project about a question that comes up whenever software acts on someone's behalf: does the action still serve the purpose that person approved?

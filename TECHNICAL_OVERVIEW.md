@@ -14,6 +14,6 @@ Human oversight spans these responsibilities. A person should be able to underst
 
 ## Research direction
 
-ORVANTH is in the architecture and design phase. The next research question is how well these responsibilities account for changes in a user's intent and for gaps in what a platform can report. Prototype evaluation is a future step. The scenarios above describe design goals.
+ORVANTH is in the architecture and design phase. The next research question is how well these responsibilities account for changes in a user's intent and for gaps in what a platform can report. The [six executable cases](scenarios.py) exercise a simple approval comparison. They assume accurate observations and evaluate only the decision, leaving enforcement and platform testing to future work. The scenarios above describe design goals.
 
 [Return to the project introduction](README.md)
