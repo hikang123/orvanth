@@ -1,5 +1,7 @@
 # ORVANTH
 
+[Contribute in English](CONTRIBUTING.md) · [Open an issue](https://github.com/hikang123/orvanth/issues/new) · [Browse pull requests](https://github.com/hikang123/orvanth/pulls)
+
 **Would you let an assistant send a private document to a cloud model after approving a local summary?**
 
 ```mermaid
